@@ -1,0 +1,8 @@
+name = "dragonboatbiharbackend"
+compatibility_date = "2025-07-18"
+main = "src/index.js"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dragonboatbihardb"
+database_id = "2fb9c288-273f-4c9a-a4b8-6240d138bd09"
